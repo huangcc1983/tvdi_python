@@ -1,0 +1,11 @@
+[theme]
+base = "light"
+primaryColor = "#28715F"
+backgroundColor = "#F5F7F4"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#20312B"
+borderColor = "#DCE6E0"
+showWidgetBorder = true
+baseRadius = "1rem"
+buttonRadius = "1rem"
+font = "sans-serif"
